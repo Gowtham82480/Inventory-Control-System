@@ -1,0 +1,34 @@
+[
+    {
+        "product_id": "P001",
+        "name": "Notebook",
+        "category": "Stationery",
+        "price": 50.0,
+        "quantity": 98,
+        "min_stock": 20
+    },
+    {
+        "product_id": "P002",
+        "name": "Ball Pen",
+        "category": "Stationery",
+        "price": 15.0,
+        "quantity": 8,
+        "min_stock": 5
+    },
+    {
+        "product_id": "P003",
+        "name": "USB Cable",
+        "category": "Electronics",
+        "price": 150.0,
+        "quantity": 38,
+        "min_stock": 10
+    },
+    {
+        "product_id": "P004",
+        "name": "Desk Lamp",
+        "category": "Electronics",
+        "price": 450.0,
+        "quantity": 4,
+        "min_stock": 5
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "timestamp": "2026-08-01 09:15:00",
+        "product_id": "P001",
+        "product_name": "Notebook",
+        "movement_type": "STOCK IN",
+        "quantity": 100
+    },
+    {
+        "timestamp": "2026-08-05 11:30:00",
+        "product_id": "P002",
+        "product_name": "Ball Pen",
+        "movement_type": "STOCK OUT",
+        "quantity": 12
+    },
+    {
+        "timestamp": "2026-08-20 10:54:39",
+        "product_id": "P003",
+        "product_name": "USB Cable",
+        "movement_type": "STOCK OUT",
+        "quantity": 2
+    },
+    {
+        "timestamp": "2026-08-20 11:18:26",
+        "product_id": "P004",
+        "product_name": "Desk Lamp",
+        "movement_type": "STOCK IN",
+        "quantity": 2
+    },
+    {
+        "timestamp": "2026-08-20 11:18:58",
+        "product_id": "P001",
+        "product_name": "Notebook",
+        "movement_type": "STOCK OUT",
+        "quantity": 2
+    },
+    {
+        "timestamp": "2026-08-20 11:21:54",
+        "product_id": "P004",
+        "product_name": "Desk Lamp",
+        "movement_type": "STOCK OUT",
+        "quantity": 3
+    }
+]
